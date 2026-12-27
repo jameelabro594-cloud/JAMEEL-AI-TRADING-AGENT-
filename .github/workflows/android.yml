@@ -21,5 +21,5 @@ jobs:
       uses: gradle/gradle-build-action@v2
 
     - name: Build with Gradle
-      run: gradle assembleDebug
+      run: gradle :app:assembleDebug
 
