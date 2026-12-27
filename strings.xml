@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Trading Agent</string>
+    <string name="disclaimer">Experimental AI analysis, not financial advice. Signals can be wrong and you can lose money.</string>
+</resources>
